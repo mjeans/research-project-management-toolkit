@@ -21,3 +21,5 @@ Each person in the denominator completed a first recall and had a second-recall 
 3. **Return with a decision next month.** The evaluation lead will report the same numerator and denominator by site for the next closed-window cohort, alongside evening-slot use, staff hours, and opt-outs. Continue for one more cycle only if completion rises by at least 10 percentage points at **each** site, within the agreed staffing and contact limits. If counts are too small to interpret, report them and recommend whether to extend observation; if burden rises or scheduling is not the barrier, stop and investigate with the sites.
 
 This is a feasibility decision, not an estimate of the effect of evening appointments. Record the sponsor's choice and owner in the decision log; carry unresolved measurement risk forward under [R001](risk-register.csv).
+
+[Follow the simulated decision through closeout](decision-log.md), including the staffing cost and the result that stopped the test.
